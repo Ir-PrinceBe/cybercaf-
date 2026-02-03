@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Accueil Cybercafé Israël</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#135bec",
+              "background-light": "#f6f6f8",
+              "background-dark": "#101622",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Navbar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-gray-200 dark:border-b-[#282e39] px-10 py-4 bg-background-light dark:bg-background-dark sticky top-0 z-50">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-8 flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">terminal</span>
+</div>
+<h2 class="text-gray-900 dark:text-white text-xl font-bold leading-tight tracking-tight">Cybercafé Israël</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors" href="#">Gaming</a>
+<a class="text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors" href="#">Coworking</a>
+<a class="text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors" href="#">Impression</a>
+<a class="text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors" href="#">Tarifs</a>
+</nav>
+<div class="flex gap-2">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-10 px-4 bg-transparent border border-gray-300 dark:border-[#282e39] text-gray-900 dark:text-white text-sm font-bold">
+                            Connexion
+                        </button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold">
+                            Réserver
+                        </button>
+</div>
+</div>
+</header>
+<main class="flex flex-1 flex-col items-center">
+<div class="layout-content-container flex flex-col max-w-[1200px] w-full px-4 md:px-10">
+<!-- Hero Section -->
+<div class="py-10">
+<div class="relative overflow-hidden rounded-xl bg-slate-900">
+<div class="flex min-h-[520px] flex-col gap-6 bg-cover bg-center bg-no-repeat items-start justify-center px-8 md:px-16" data-alt="Futuristic cyber cafe interior with neon blue lighting and high-end computers" style='background-image: linear-gradient(rgba(16, 22, 34, 0.8) 0%, rgba(16, 22, 34, 0.4) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuA5FcW87wsTpg02d3pIhOW-ZX6jYePYljc7xWwzWYLkPVe-QG9B2gWqPF4dW6UUIQcpgBDFVewgGS8yNsjh4TEb9Hx3tVParQ3FCBAbyl5WaY9XSVsgfj9FZAQRLYmHQC9Tt6gWTsXzYo5MsrnnTVcEWBT_LzzUiUBF5niEzbw9uI-kcvVz7DUyT5DeoZpL2pR1Ly-dCbcGtE_gRo7LR3gyarGl5Dz9vMdcXCTvtoqVQ4b9hbxErmTIMxfSmgE4FvePGm1iJKZLvsg");'>
+<div class="flex flex-col gap-4 max-w-2xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/20 text-primary border border-primary/30 w-fit">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+<span class="text-xs font-bold uppercase tracking-wider">Live: 24 postes libres</span>
+</div>
+<h1 class="text-white text-5xl font-black leading-[1.1] tracking-tight md:text-6xl">
+                                        L'excellence High-Tech au cœur d'Israël
+                                    </h1>
+<p class="text-gray-300 text-lg md:text-xl font-normal leading-relaxed max-w-lg">
+                                        Espace premium pour gamers, freelances et étudiants. Matériel de pointe, fibre optique et café barista illimité.
+                                    </p>
+</div>
+<div class="flex gap-4 mt-4">
+<button class="flex min-w-[180px] cursor-pointer items-center justify-center rounded-lg h-14 px-6 bg-primary text-white text-base font-bold transition-transform hover:scale-105">
+                                        Réserver un poste
+                                    </button>
+<button class="flex min-w-[180px] cursor-pointer items-center justify-center rounded-lg h-14 px-6 bg-white/10 backdrop-blur-md text-white border border-white/20 text-base font-bold hover:bg-white/20 transition-all">
+                                        Voir nos tarifs
+                                    </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Stats / Live Availability -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 py-8">
+<div class="flex flex-col gap-2 rounded-xl p-8 bg-white dark:bg-[#1a2130] border border-gray-100 dark:border-[#282e39] shadow-sm">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-primary">desktop_windows</span>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-medium uppercase tracking-wider">Postes Disponibles</p>
+</div>
+<p class="text-gray-900 dark:text-white tracking-tight text-4xl font-bold leading-tight">14 / 40</p>
+<div class="w-full bg-gray-200 dark:bg-gray-700 h-2 rounded-full mt-2 overflow-hidden">
+<div class="bg-primary h-full w-[35%]"></div>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-xl p-8 bg-white dark:bg-[#1a2130] border border-gray-100 dark:border-[#282e39] shadow-sm">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-primary">groups</span>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-medium uppercase tracking-wider">Membres Actifs</p>
+</div>
+<p class="text-gray-900 dark:text-white tracking-tight text-4xl font-bold leading-tight">1,248</p>
+<p class="text-emerald-500 text-xs font-medium">+12 nouveaux aujourd'hui</p>
+</div>
+<div class="flex flex-col gap-2 rounded-xl p-8 bg-white dark:bg-[#1a2130] border border-gray-100 dark:border-[#282e39] shadow-sm">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-primary">speed</span>
+<p class="text-gray-600 dark:text-gray-400 text-sm font-medium uppercase tracking-wider">Vitesse Réseau</p>
+</div>
+<p class="text-gray-900 dark:text-white tracking-tight text-4xl font-bold leading-tight">2 ms</p>
+<p class="text-gray-500 text-xs font-medium">Latence fibre ultra-basse</p>
+</div>
+</div>
+<!-- Services Section -->
+<div class="flex flex-col gap-10 py-16">
+<div class="flex flex-col gap-4 text-center items-center">
+<h2 class="text-gray-900 dark:text-white tracking-tight text-4xl font-black leading-tight max-w-[720px]">
+                                Un espace conçu pour la performance
+                            </h2>
+<p class="text-gray-600 dark:text-gray-400 text-lg font-normal leading-normal max-w-[600px]">
+                                Que vous soyez un pro-gamer, un développeur en remote ou un étudiant, nous avons l'équipement qu'il vous faut.
+                            </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="flex flex-col gap-5 group cursor-pointer">
+<div class="w-full aspect-video bg-cover bg-center rounded-xl transition-transform group-hover:scale-[1.02] border border-gray-200 dark:border-gray-800" data-alt="Pro gaming station with RTX graphics cards and 360Hz monitors" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB8Iwgz065KWrD6uxXocJptHESHp7OSq5t69oRI7fWBl1SMJ7Ln1iyilE9IBp_6zIZRGTKKgAtC2mw-ENJHGqCEnjuLKeBQwcoU5p8yB8DstM-Qj6hDOmqNOoazoNTo6H-PNYqfOJKACRvi4yAtBdMi3CmPuCjKVXoAXnNA4heoXJSfYTKrpLLCncttHUP91LA32jVBTbaKeQZh0q9piEd96eIB2l3Y0_d29WEp-F5JLJAeDCcc5E342e0ivc31NGOYg8sEbfp-lWg");'></div>
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary text-xl">sports_esports</span>
+<p class="text-gray-900 dark:text-white text-xl font-bold leading-normal">Zone Gaming Pro</p>
+</div>
+<p class="text-gray-600 dark:text-[#9da6b9] text-base leading-relaxed">
+                                        PC survoltés (RTX 4090), écrans 360Hz, souris ultralégères et sièges Secretlab pour un confort total.
+                                    </p>
+</div>
+</div>
+<div class="flex flex-col gap-5 group cursor-pointer">
+<div class="w-full aspect-video bg-cover bg-center rounded-xl transition-transform group-hover:scale-[1.02] border border-gray-200 dark:border-gray-800" data-alt="Modern coworking space with clean wooden tables and plants" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC6Bq1MEkRG5W4aTnRzaPa6IpgIlXPUreRxq9IIXp-1rvg1fXXcvaxAkRXIempaO5EZm6KLDpNTCVcIIzBcaaSUTzYus3HT7yq0V6tEoeAgBRKe2BzANxbtPYeSr6_NKGPrJ4XE1_Zkw3qq7qQIJcugxVwj5vRD7z-c1LaqjSvcARsEMUFeh080cl1kEniQ9u2XAuqi-wSTthtSx4C_IKulcvgDCizghITwiklU-tMn3GC0YCmvl-7xNdmQ7prlsPTTyviRNmS8uZk");'></div>
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary text-xl">work</span>
+<p class="text-gray-900 dark:text-white text-xl font-bold leading-normal">Espace Coworking</p>
+</div>
+<p class="text-gray-600 dark:text-[#9da6b9] text-base leading-relaxed">
+                                        Espace calme avec ports Ethernet 10Gbps, prises universelles, café barista à volonté et climatisation réglable.
+                                    </p>
+</div>
+</div>
+<div class="flex flex-col gap-5 group cursor-pointer">
+<div class="w-full aspect-video bg-cover bg-center rounded-xl transition-transform group-hover:scale-[1.02] border border-gray-200 dark:border-gray-800" data-alt="Professional printing and scanning station" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBBuU7tfnDHFFrLmZUY-zoJD5AeoXEIu9tT9A8h7qiUBKC4GCNtdTThJ0BT0vbRFC02Vg1Tau993Yw7Ee-MF1AuYLptoF2v4nIu_cTZ6wCrZrJTb8S00dfXOy2-GVazkQIVzJJ2P_iQ6B4VIruTgKG2Xv0XqeLHF_FguEiGNQ58y9l8DSy44RZTaGA48OQTjygiJAY1uXlehn7Binc2Vh5GuOKlG7Z5Qe4fy7jdSeOhPJnK1SAlLv_py48Df1bHwArfJoTLA6CZjEE");'></div>
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary text-xl">print</span>
+<p class="text-gray-900 dark:text-white text-xl font-bold leading-normal">Services Business</p>
+</div>
+<p class="text-gray-600 dark:text-[#9da6b9] text-base leading-relaxed">
+                                        Impression laser couleur haute fidélité, scanner professionnel A3, et plastification de documents express.
+                                    </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Testimonials Header -->
+<div class="mt-8 border-t border-gray-100 dark:border-[#282e39] pt-10">
+<h2 class="text-gray-900 dark:text-white text-3xl font-bold leading-tight tracking-tight px-4 pb-8 text-center">Ce que disent nos membres</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-20 px-4">
+<div class="p-8 rounded-xl bg-gray-50 dark:bg-[#1a2130] border border-gray-100 dark:border-[#282e39]">
+<div class="flex gap-1 text-primary mb-4">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="text-gray-700 dark:text-gray-300 italic mb-6">"Le meilleur ping que j'ai jamais eu en Israël. L'ambiance est pro et le café est excellent. C'est devenu mon QG pour mes tournois le week-end."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold">JD</div>
+<div>
+<p class="text-gray-900 dark:text-white font-bold text-sm">Jonathan D.</p>
+<p class="text-gray-500 text-xs uppercase">Pro Gamer</p>
+</div>
+</div>
+</div>
+<div class="p-8 rounded-xl bg-gray-50 dark:bg-[#1a2130] border border-gray-100 dark:border-[#282e39]">
+<div class="flex gap-1 text-primary mb-4">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star_half</span>
+</div>
+<p class="text-gray-700 dark:text-gray-300 italic mb-6">"Parfait pour bosser sur mes projets de dev. La connexion est d'une stabilité exemplaire et l'espace coworking est vraiment calme. Je recommande vivement."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold">SL</div>
+<div>
+<p class="text-gray-900 dark:text-white font-bold text-sm">Sarah L.</p>
+<p class="text-gray-500 text-xs uppercase">Freelance Full-stack</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer / Contact Preview -->
+<footer class="mt-auto py-12 border-t border-gray-100 dark:border-[#282e39]">
+<div class="flex flex-col md:flex-row justify-between gap-10">
+<div class="flex flex-col gap-4 max-w-sm">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined">terminal</span>
+<h3 class="text-gray-900 dark:text-white text-lg font-bold">Cybercafé Israël</h3>
+</div>
+<p class="text-gray-600 dark:text-gray-400 text-sm">Le hub technologique premium de Tel Aviv. Ouvert 24/7 pour les passionnés et les professionnels.</p>
+<div class="flex gap-4 mt-2">
+<a class="text-gray-400 hover:text-primary" href="#"><span class="material-symbols-outlined">social_leaderboard</span></a>
+<a class="text-gray-400 hover:text-primary" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-gray-400 hover:text-primary" href="#"><span class="material-symbols-outlined">mail</span></a>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-10">
+<div class="flex flex-col gap-3">
+<p class="text-gray-900 dark:text-white font-bold text-sm">Services</p>
+<a class="text-gray-600 dark:text-gray-400 text-sm hover:underline" href="#">E-Sports</a>
+<a class="text-gray-600 dark:text-gray-400 text-sm hover:underline" href="#">Coworking</a>
+<a class="text-gray-600 dark:text-gray-400 text-sm hover:underline" href="#">Location PC</a>
+</div>
+<div class="flex flex-col gap-3">
+<p class="text-gray-900 dark:text-white font-bold text-sm">Lieu</p>
+<p class="text-gray-600 dark:text-gray-400 text-sm">HaYarkon St 123</p>
+<p class="text-gray-600 dark:text-gray-400 text-sm">Tel Aviv-Yafo</p>
+<p class="text-gray-600 dark:text-gray-400 text-sm">+972 3-XXX-XXXX</p>
+</div>
+<div class="flex flex-col gap-3">
+<p class="text-gray-900 dark:text-white font-bold text-sm">Horaires</p>
+<p class="text-gray-600 dark:text-gray-400 text-sm">Lun - Jeu: 24h/24</p>
+<p class="text-gray-600 dark:text-gray-400 text-sm">Ven: 00:00 - 17:00</p>
+<p class="text-gray-600 dark:text-gray-400 text-sm">Sam: 19:00 - 23:59</p>
+</div>
+</div>
+</div>
+<div class="mt-12 text-center text-gray-500 text-xs">
+                            © 2024 Cybercafé Israël. Tous droits réservés. Propulsé par la fibre optique locale.
+                        </div>
+</footer>
+</div>
+</main>
+</div>
+</div>
+</body></html>
